@@ -1,0 +1,8 @@
+{
+  "name": "webgis-paparan-ekonomi-pantura",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": { "build": "python3 scripts/build.py" },
+  "dependencies": { "@fontsource/source-sans-3": "6.0.1", "maplibre-gl": "5.24.2" }
+}
